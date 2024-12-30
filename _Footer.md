@@ -1,6 +1,3 @@
-Okay, here's a custom footer you can use for your GitHub blog posts about the SKYWATCH Sentinel project:
-
-```
 ---
 
 **Connect with SKYWATCH Sentinel:**
